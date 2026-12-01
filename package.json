@@ -18,7 +18,7 @@
   "dependencies": {
     "@ai-sdk/amazon-bedrock": "^5.0.146",
     "@ai-sdk/provider-utils": "^5.0.83",
-    "@aws-sdk/credential-providers": "^3.1175.0",
+    "@aws-sdk/credential-providers": "^3.1176.0",
     "@grpc/grpc-js": "^1.14.7",
     "@mastra/core": "^1.85.0",
     "@mastra/duckdb": "^1.19.1",
@@ -35,23 +35,23 @@
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@duckdb/node-bindings": "2.0.0-r.1",
+    "@duckdb/node-bindings": "2.0.1-r.1",
     "@mastra/deployer": "^1.85.0",
     "@types/node": "^26.6.6",
     "mastra": "^1.40.1",
-    "oxfmt": "^0.79.0",
-    "oxlint": "^1.94.0",
+    "oxfmt": "^0.80.0",
+    "oxlint": "^1.95.0",
     "typescript": "^7.0.2"
   },
   "devEngines": {
     "packageManager": {
       "name": "pnpm",
-      "version": "12.23.0",
+      "version": "12.25.1",
       "onFail": "download"
     },
     "runtime": {
       "name": "node",
-      "version": "^26.13.1",
+      "version": "^26.14.0",
       "onFail": "download"
     }
   }
