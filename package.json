@@ -16,9 +16,9 @@
     "lint-fix": "oxfmt && oxlint --fix"
   },
   "dependencies": {
-    "@ai-sdk/amazon-bedrock": "^5.0.147",
-    "@ai-sdk/provider-utils": "^5.0.83",
-    "@aws-sdk/credential-providers": "^3.1177.0",
+    "@ai-sdk/amazon-bedrock": "^5.0.149",
+    "@ai-sdk/provider-utils": "^5.0.85",
+    "@aws-sdk/credential-providers": "^3.1178.0",
     "@grpc/grpc-js": "^1.14.7",
     "@mastra/core": "^1.86.0",
     "@mastra/duckdb": "^1.19.2",
@@ -37,7 +37,7 @@
   "devDependencies": {
     "@duckdb/node-bindings": "2.0.1-r.1",
     "@mastra/deployer": "^1.86.0",
-    "@types/node": "^26.6.10",
+    "@types/node": "^26.6.11",
     "mastra": "^1.40.2",
     "oxfmt": "^0.80.0",
     "oxlint": "^1.95.0",
@@ -46,7 +46,7 @@
   "devEngines": {
     "packageManager": {
       "name": "pnpm",
-      "version": "12.25.1",
+      "version": "12.26.0",
       "onFail": "download"
     },
     "runtime": {
