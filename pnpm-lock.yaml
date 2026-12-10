@@ -192,8 +192,8 @@ importers:
   .:
     dependencies:
       '@ai-sdk/amazon-bedrock':
-        specifier: ^5.0.152
-        version: 5.0.152(zod@4.6.7)
+        specifier: ^5.0.153
+        version: 5.0.153(zod@4.6.7)
       '@ai-sdk/provider-utils':
         specifier: ^5.0.87
         version: 5.0.87(zod@4.6.7)
@@ -300,8 +300,8 @@ packages:
       express:
         optional: true
 
-  '@ai-sdk/amazon-bedrock@5.0.152':
-    resolution: {integrity: sha512-bVaS5bf2FuhWADSODwZawt9RJ4XYbI4oscWPTMKP0Law+53QstmQd6hKl9qS/kIKP6YRh0rY4Hbol2En/Vpcnw==}
+  '@ai-sdk/amazon-bedrock@5.0.153':
+    resolution: {integrity: sha512-XRL8PolzaNEaCrDoxkbDfLHANjeXRFfPqpfSV/84bV2Dl+2zpG5Myu+kjeyeBfUuD/YnPVW+ny0ESnszSx0iKw==}
     engines: {node: '>=22'}
     peerDependencies:
       zod: ^3.25.76 || ^4.1.8
@@ -312,8 +312,8 @@ packages:
     peerDependencies:
       zod: ^3.25.76 || ^4.1.8
 
-  '@ai-sdk/openai@4.0.127':
-    resolution: {integrity: sha512-PaHEWnldgPuWD2nvWf7oWO6wmxnRrcOqHfzlA23vp/RurkDT/78okV6vUYT49/B5pER7rwEpyQmF/Hl78HFuhQ==}
+  '@ai-sdk/openai@4.0.128':
+    resolution: {integrity: sha512-Rg7gVstKke+0fh4q7gNYoiYEgdEBzoSpbFVMz//vglltIAyrY105WZqYOTvzgOfkm4+PV8d4KPRx94tDJcmghg==}
     engines: {node: '>=22'}
     peerDependencies:
       zod: ^3.25.76 || ^4.1.8
@@ -1545,11 +1545,11 @@ packages:
     resolution: {integrity: sha512-3fhvdnSFTcLGgaVIISc+269N4j2ugpUsiRErdT+M2vyOc0b3Vgs2mvSPdFyq2insCL4vFLiHOZxg7SddSFjMTQ==}
     engines: {node: '>=22.13'}
 
-  '@posthog/core@1.69.9':
-    resolution: {integrity: sha512-MX4mYFHDSd7axg10IqcK3ZNrFis2U+ESdEupM+aGxhYgUhf/gNKdWzZWEbkl4oqJhx1rZBF+/rmt+exuqx/cKQ==}
+  '@posthog/core@1.70.0':
+    resolution: {integrity: sha512-WA3e+gq2+HTGkNAZIFVsk377JBUaUYXRbk/im31OJPzftRaiTCAj8LRNCml/pNBCfbssocwJ5+t+pP6HbqSb8Q==}
 
-  '@posthog/types@1.428.0':
-    resolution: {integrity: sha512-L/sVni5NqCy1bgXvHPQo5bQiTRY5OHMxKU2m4dN8GyrjoHn1+c/zpQXauS7kBhVjVgr4F6kHfBTx3WKSnQnfrQ==}
+  '@posthog/types@1.428.1':
+    resolution: {integrity: sha512-Aq35UVDX/fUIlsfIYtau18Rn10ZCcNy9fEwkED6GfsvCjYn+VGE1EtXj/qZN+3RmBkltBxRAzNw2XTXgxuXD7Q==}
 
   '@protobufjs/aspromise@1.1.2':
     resolution: {integrity: sha512-j+gKExEuLmKwvz3OgROXtrJ2UG2x8Ch2YZUxahh+s1F2HZ+wAceUNLkvy6zKCPVRkU++ZWQrdxsUeQXmcg4uoQ==}
@@ -1632,11 +1632,11 @@ packages:
       rollup:
         optional: true
 
-  '@rollup/pluginutils@5.5.1':
-    resolution: {integrity: sha512-P9ZvnfouRu4MSC+ilERaw6FmZs8zqKhpHxEs4aGDGWQAMzQGXnhvCSvoNwokfNvdt7t3Y5Y4p6gStQgezeIqug==}
+  '@rollup/pluginutils@5.6.0':
+    resolution: {integrity: sha512-sHGIxCuydUbd2Rr3eg5TQqXSIA5Gi7esaC0T+v1Wr4n2jbJMXb9r133pRajV+5HM3dgr0bJIQQPO6ZxXabFTYQ==}
     engines: {node: '>=14.0.0'}
     peerDependencies:
-      rollup: ^1.20.0||^2.0.0||^3.0.0||^4.0.0
+      rollup: ^1.20.0||^2.0.0||^3.0.0||^4.0.0||^5.0.0
     peerDependenciesMeta:
       rollup:
         optional: true
@@ -2146,8 +2146,8 @@ packages:
       bare-events:
         optional: true
 
-  bare-url@2.6.0:
-    resolution: {integrity: sha512-9wIg3AZclU+4ZW+SWNr1PFKWQf07RgY5BuVulMo2Ycbi+rQ7ZsAtRwTHu/o/0i2wkqVhiw7KifMMPZeoHt2uyQ==}
+  bare-url@2.7.0:
+    resolution: {integrity: sha512-48b3W9LRAceBrmsMr5IbSyC1MedLDfhOUOmpnBhCBNCPskfFf+2Ruo0uGn17BxfLTjBavg4bfAOZKRXWRAF1gg==}
 
   base64-js@1.5.1:
     resolution: {integrity: sha512-AKpaYlHn8t4SVbOHCy+b5+KKgvR4vrsD8vbvrbiQJps7fKDTkjkDry6ji0rUJjC0kzbNePLwzxq8iypo41qeWA==}
@@ -2327,8 +2327,8 @@ packages:
     resolution: {integrity: sha512-ZMAvlcu4AfmtJ4K/0hs0uofVUZPSeLG/w4yOyZawQLl9YEy8iDKIxIIPsUAlS907clC7bgD17e73vi5unwNE/g==}
     engines: {node: '>=12.0.0'}
 
-  electron-to-chromium@1.5.497:
-    resolution: {integrity: sha512-6AOdatCqk0KqRbYrO2+ZfyE6I4ukT07lGc0uXBPapvIg4vZ00hg+8kdO19nL7PVfS2pQBTb9yzdt1efkz02vvw==}
+  electron-to-chromium@1.5.498:
+    resolution: {integrity: sha512-P02U3wj5rBL6EuG122W02qXCQnsH4D7ZslICjT5mfXoWP9RuFd4Ys/1+h/qH5vOZqUSV24SsiAQIq3BshcYLBw==}
 
   emoji-regex@8.0.0:
     resolution: {integrity: sha512-MSjYzcWNOA0ewAHpz0MxpYFvwg6yjy1NG3xteoqz644VCo/RPgnr1/GGt+ic3iJTzQ8Eu3TdM14SawnVUmGE6A==}
@@ -3416,10 +3416,10 @@ snapshots:
     optionalDependencies:
       '@grpc/grpc-js': 1.14.7
 
-  '@ai-sdk/amazon-bedrock@5.0.152(zod@4.6.7)':
+  '@ai-sdk/amazon-bedrock@5.0.153(zod@4.6.7)':
     dependencies:
       '@ai-sdk/anthropic': 4.0.113(zod@4.6.7)
-      '@ai-sdk/openai': 4.0.127(zod@4.6.7)
+      '@ai-sdk/openai': 4.0.128(zod@4.6.7)
       '@ai-sdk/provider': 4.0.40
       '@ai-sdk/provider-utils': 5.0.87(zod@4.6.7)
       '@smithy/eventstream-codec': 4.5.2
@@ -3433,7 +3433,7 @@ snapshots:
       '@ai-sdk/provider-utils': 5.0.87(zod@4.6.7)
       zod: 4.6.7
 
-  '@ai-sdk/openai@4.0.127(zod@4.6.7)':
+  '@ai-sdk/openai@4.0.128(zod@4.6.7)':
     dependencies:
       '@ai-sdk/provider': 4.0.40
       '@ai-sdk/provider-utils': 5.0.87(zod@4.6.7)
@@ -4551,7 +4551,7 @@ snapshots:
   '@optimize-lodash/rollup-plugin@6.0.0(rollup@4.69.3)':
     dependencies:
       '@optimize-lodash/transform': 4.0.0
-      '@rollup/pluginutils': 5.5.1(rollup@4.69.3)
+      '@rollup/pluginutils': 5.6.0(rollup@4.69.3)
       rollup: 4.69.3
 
   '@optimize-lodash/transform@4.0.0':
@@ -4702,11 +4702,11 @@ snapshots:
     dependencies:
       validate-npm-package-name: 7.0.2
 
-  '@posthog/core@1.69.9':
+  '@posthog/core@1.70.0':
     dependencies:
-      '@posthog/types': 1.428.0
+      '@posthog/types': 1.428.1
 
-  '@posthog/types@1.428.0': {}
+  '@posthog/types@1.428.1': {}
 
   '@protobufjs/aspromise@1.1.2': {}
 
@@ -4734,7 +4734,7 @@ snapshots:
 
   '@rollup/plugin-commonjs@29.0.2(rollup@4.69.3)':
     dependencies:
-      '@rollup/pluginutils': 5.5.1(rollup@4.69.3)
+      '@rollup/pluginutils': 5.6.0(rollup@4.69.3)
       commondir: 1.0.1
       estree-walker: 2.0.2
       fdir: 6.5.0(picomatch@4.0.7)
@@ -4753,13 +4753,13 @@ snapshots:
 
   '@rollup/plugin-json@6.1.0(rollup@4.69.3)':
     dependencies:
-      '@rollup/pluginutils': 5.5.1(rollup@4.69.3)
+      '@rollup/pluginutils': 5.6.0(rollup@4.69.3)
     optionalDependencies:
       rollup: 4.69.3
 
   '@rollup/plugin-node-resolve@16.0.3(rollup@4.69.3)':
     dependencies:
-      '@rollup/pluginutils': 5.5.1(rollup@4.69.3)
+      '@rollup/pluginutils': 5.6.0(rollup@4.69.3)
       '@types/resolve': 1.20.2
       deepmerge: 4.3.1
       is-module: 1.0.0
@@ -4771,7 +4771,7 @@ snapshots:
     optionalDependencies:
       rollup: 4.69.3
 
-  '@rollup/pluginutils@5.5.1(rollup@4.69.3)':
+  '@rollup/pluginutils@5.6.0(rollup@4.69.3)':
     dependencies:
       '@types/estree': 1.0.11
       estree-walker: 2.0.2
@@ -5082,7 +5082,7 @@ snapshots:
       bare-events: 2.10.3
       bare-path: 3.1.3
       bare-stream: 2.13.4(bare-buffer@3.7.4)(bare-events@2.10.3)
-      bare-url: 2.6.0
+      bare-url: 2.7.0
     optionalDependencies:
       bare-buffer: 3.7.4
     transitivePeerDependencies:
@@ -5102,7 +5102,7 @@ snapshots:
     transitivePeerDependencies:
       - react-native-b4a
 
-  bare-url@2.6.0:
+  bare-url@2.7.0:
     dependencies:
       bare-buffer: 3.7.4
       bare-path: 3.1.3
@@ -5126,7 +5126,7 @@ snapshots:
     dependencies:
       baseline-browser-mapping: 2.11.41
       caniuse-lite: 1.0.30001829
-      electron-to-chromium: 1.5.497
+      electron-to-chromium: 1.5.498
       node-releases: 2.0.67
       update-browserslist-db: 1.4.0(browserslist@4.29.6)
 
@@ -5250,7 +5250,7 @@ snapshots:
 
   efrt@2.9.0: {}
 
-  electron-to-chromium@1.5.497: {}
+  electron-to-chromium@1.5.498: {}
 
   emoji-regex@8.0.0: {}
 
@@ -6055,7 +6055,7 @@ snapshots:
 
   posthog-node@5.74.0(@opentelemetry/api@1.10.0):
     dependencies:
-      '@posthog/core': 1.69.9
+      '@posthog/core': 1.70.0
     optionalDependencies:
       '@opentelemetry/api': 1.10.0
 
