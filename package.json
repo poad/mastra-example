@@ -16,9 +16,9 @@
     "lint-fix": "oxfmt && oxlint --fix"
   },
   "dependencies": {
-    "@ai-sdk/amazon-bedrock": "^5.0.154",
+    "@ai-sdk/amazon-bedrock": "^5.0.155",
     "@ai-sdk/provider-utils": "^5.0.88",
-    "@aws-sdk/credential-providers": "^3.1184.0",
+    "@aws-sdk/credential-providers": "^3.1185.0",
     "@grpc/grpc-js": "^1.14.7",
     "@mastra/core": "^1.87.0",
     "@mastra/duckdb": "^1.19.3",
@@ -39,8 +39,8 @@
     "@mastra/deployer": "^1.87.0",
     "@types/node": "^26.6.11",
     "mastra": "^1.41.0",
-    "oxfmt": "^0.81.0",
-    "oxlint": "^1.96.0",
+    "oxfmt": "^0.82.0",
+    "oxlint": "^1.97.0",
     "typescript": "^7.0.2"
   },
   "devEngines": {
