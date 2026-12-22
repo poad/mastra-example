@@ -18,7 +18,7 @@
   "dependencies": {
     "@ai-sdk/amazon-bedrock": "^5.0.161",
     "@ai-sdk/provider-utils": "^5.0.92",
-    "@aws-sdk/credential-providers": "^3.1189.0",
+    "@aws-sdk/credential-providers": "^3.1190.0",
     "@grpc/grpc-js": "^1.14.7",
     "@mastra/core": "^1.89.0",
     "@mastra/duckdb": "^1.19.4",
@@ -39,7 +39,7 @@
     "@mastra/deployer": "^1.89.0",
     "@types/node": "^26.6.12",
     "mastra": "^1.43.0",
-    "oxfmt": "^0.82.0",
+    "oxfmt": "^0.83.0",
     "oxlint": "^1.98.0",
     "typescript": "^7.0.2"
   },
