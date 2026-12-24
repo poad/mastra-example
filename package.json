@@ -16,9 +16,9 @@
     "lint-fix": "oxfmt && oxlint --fix"
   },
   "dependencies": {
-    "@ai-sdk/amazon-bedrock": "^5.0.163",
-    "@ai-sdk/provider-utils": "^5.0.93",
-    "@aws-sdk/credential-providers": "^3.1191.0",
+    "@ai-sdk/amazon-bedrock": "^5.0.165",
+    "@ai-sdk/provider-utils": "^5.0.94",
+    "@aws-sdk/credential-providers": "^3.1192.0",
     "@grpc/grpc-js": "^1.14.7",
     "@mastra/core": "^1.89.0",
     "@mastra/duckdb": "^1.19.4",
@@ -31,7 +31,7 @@
     "@mastra/otel-bridge": "^1.6.5",
     "@mastra/otel-exporter": "^1.6.5",
     "@opentelemetry/api": "^1.10.0",
-    "@opentelemetry/exporter-trace-otlp-grpc": "^0.302.0",
+    "@opentelemetry/exporter-trace-otlp-grpc": "^0.303.0",
     "zod": "^4.6.7"
   },
   "devDependencies": {
